@@ -18,11 +18,11 @@ Here are some ideas to get you started:
 He got a website: [steosumit.tech ](https://steosumit.tech/)
 
 He is :
-- 🔭 currently working on AI agentic systems, automation, and web security<br><br>
+- 🔭 currently working on AI agentic systems, Security Engineering<br><br>
 - 👯 looking to collaborate on anything that involves connecting complex dots<br><br>
-- 🤝 looking for help with exploring AI security, automation gaps, risk management and compliance<br><br>
-- 🌱 currently learning AI and Web Security, forensics, blue team tools<br><br>
-- 💬 ask him about implementing AI/LLM workflow integrations<br><br>
+- 🤝 looking for help with exploring AI security, risk management and compliance<br><br>
+- 🌱 currently learning AI Security, Compliance, and blue teaming<br><br>
+- 💬 ask him about implementing AI/LLM workflow integrations, Compliance and risk management<br><br>
 
 ⚡3 Fun fact:<br>
 - He is a VATSIM pilot—real life flight sim network<br>
@@ -48,6 +48,10 @@ He is :
 ![Oracle Cloud](https://img.shields.io/badge/OCI-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
 ## 📽️ Projects
+
+- multi-caller-mcp: MCP architecture that reduces tool calling efficiency by 80% using Typescript API definitions instead of MCP schemas. Sends 2 calls instead of N + 2.
+
+- api-sec-agent: automated pipeline to test API security vulnerabilities and actively verify the findings using LLM orchestrated tool calling.
 
 - open-multi-agent: A2A agentic system built from scratch with memory management, orchestration, local agnostic mcp client and mcp server integration, security controls(tool white listing and argument sanitization) and telemetry
 
